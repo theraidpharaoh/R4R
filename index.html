@@ -224,18 +224,6 @@ section.s.play { padding: 40px 0 24px; }
 .loop .back .rp { color: var(--repost); font-size: 18px; }
 @media (max-width: 860px) { .psy { grid-template-columns: 1fr; } .psy .wide { grid-column: auto; } }
 
-/* Glossary, rules */
-.gloss { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 40px; margin: 0; }
-.gloss div { padding: 16px 0; border-top: 1px solid var(--line); }
-.gloss dt { font-family: var(--font-display); font-weight: 700; font-size: 24px; color: var(--hi); }
-.gloss dd { margin: 4px 0 0; color: var(--muted); }
-@media (max-width: 720px) { .gloss { grid-template-columns: 1fr; } }
-.phrases { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
-.phrases span { font-family: var(--font-display); font-weight: 600; font-size: 20px; border: 2px solid var(--line); padding: 8px 14px; background: var(--panel); }
-.rules { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; max-width: 62ch; }
-.rules li { padding-left: 20px; position: relative; color: var(--muted); }
-.rules li::before { content: ""; position: absolute; left: 0; top: .6em; width: 8px; height: 8px; background: var(--accent); }
-.rules b { color: var(--text); }
 
 footer { border-top: 1px solid var(--line); padding: 36px 0 60px; color: var(--muted); font-size: 14px; }
 footer .wrap { display: grid; gap: 14px; }
@@ -263,7 +251,6 @@ footer .logo img { width: 64px; height: 64px; }
     <nav class="nav" aria-label="Main">
       <a class="l" href="#play">Play</a>
       <a class="l" href="#psychology">Why it works</a>
-      <a class="l" href="#glossary">Glossary</a>
       <a class="btn go small" data-link="buy" href="#top">BUY $R4R</a>
     </nav>
   </div>
@@ -376,43 +363,6 @@ footer .logo img { width: 64px; height: 64px; }
         </ol>
         <p class="back"><svg class="rp" aria-hidden="true"><use href="#rp"/></svg> The loop never ends.</p>
       </div>
-    </div>
-  </section>
-
-  <section class="s" id="glossary">
-    <div class="wrap">
-      <div class="sh">
-        <span class="kick">GLOSSARY</span>
-        <h2>Learn the word.</h2>
-        <p>The coin is the culture's ticker. The word is the point.</p>
-      </div>
-      <dl class="gloss">
-        <div><dt>R4R</dt><dd>Repost for repost. You repost me, I repost you.</dd></div>
-        <div><dt>Attention</dt><dd>The scarce thing traders compete for. Reposts move it around.</dd></div>
-        <div><dt>Thesis</dt><dd>A short, public case for why a token could move.</dd></div>
-        <div><dt>The loop</dt><dd>Repost, reciprocate, reach, recognition, repeat.</dd></div>
-        <div><dt>Left on read</dt><dd>You reposted and got nothing back. A ghost.</dd></div>
-        <div><dt>Mutuals</dt><dd>Accounts that reliably amplify each other.</dd></div>
-      </dl>
-      <div class="phrases" aria-label="Brand phrases">
-        <span>New feature. Ancient instinct.</span>
-        <span>The loop never ends.</span>
-        <span>R4R?</span>
-      </div>
-    </div>
-  </section>
-
-  <section class="s" id="rules">
-    <div class="wrap">
-      <div class="sh">
-        <span class="kick">HOUSE RULES</span>
-        <h2>Real use only.</h2>
-      </div>
-      <ul class="rules">
-        <li><b>Price is not the proof.</b> The test is whether traders start saying R4R without being asked or paid to.</li>
-        <li><b>No bought reposts.</b> Reciprocal reposts are not independent endorsements and we will not present them as such.</li>
-        <li><b>The term should stand alone.</b> If R4R is useful vocabulary, the coin follows. If it is not, no ticker will fix that.</li>
-      </ul>
     </div>
   </section>
 </main>
