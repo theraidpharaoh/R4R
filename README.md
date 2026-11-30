@@ -18,4 +18,4 @@ At the top of the `<script>` in `index.html`, fill in `CONFIG`:
 - `xUrl`: reserved for a future X account
 
 Also change `og.png` in the `og:image` and `twitter:image` meta tags to the full
-address, for example `https://yourdomain/og.png`, so link previews work.
+address, for example `https://r4rcoin.fun/og.png` (already set), so link previews work.
