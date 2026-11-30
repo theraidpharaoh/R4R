@@ -21,3 +21,5 @@ At the top of the `<script>` in `public/index.html`, fill in `CONFIG`:
 
 Also change `og.png` in the `og:image` and `twitter:image` meta tags to the full
 address, for example `https://r4rcoin.fun/og.png` (already set), so link previews work.
+
+Pushes to `main` redeploy the site automatically.
